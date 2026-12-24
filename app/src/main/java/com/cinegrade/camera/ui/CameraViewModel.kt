@@ -173,8 +173,7 @@ class CameraViewModel(application: Application) : AndroidViewModel(application) 
                         importedLuts = updatedList,
                         selectedCubeLut = imported,
                         gradingMode = GradingMode.LUT_ONLY,
-                        downloadingLutId = null,
-                        lutStoreOpen = false
+                        downloadingLutId = null
                     )
                     next.copy(resolvedParams = computeParams(next, next.liveAnalysis))
                 }
